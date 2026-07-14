@@ -1,0 +1,6 @@
+{
+  "name": "Habit Pro",
+  "description": "An advanced full-stack habit tracker with personalized AI habit suggestions, scheduling, dashboard metrics, and progress profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
